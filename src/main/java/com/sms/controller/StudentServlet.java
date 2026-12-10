@@ -113,5 +113,10 @@ public class StudentServlet extends HttpServlet {
 
         doGet(req, resp);
     }
+
+    @PostMapping("/login")
+    public String login() {
+        return "Login Successful";
+    }
 }
 
